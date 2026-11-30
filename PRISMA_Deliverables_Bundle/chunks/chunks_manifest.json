@@ -1,0 +1,580 @@
+{
+  "schema_version": "1.0.0",
+  "document_title": "BUFT Conf. Lit. Review",
+  "target_url": "https://docs.google.com/document/d/1zaitX6fvfwOetCpS2KBi22eNhHjfZ29HlZiBWrT7E4g/edit?usp=sharing",
+  "typography": {
+    "font_family": "Times New Roman",
+    "body_size_pt": 11.5,
+    "table_size_pt": 9.5,
+    "citation_style": "IEEE"
+  },
+  "corpus_counts": {
+    "local_pdfs_appraised": 14,
+    "pdf_duplicates": 0,
+    "contextual_references": 19,
+    "total_unique_references": 33,
+    "nr_stages": [
+      "identification_database_hits",
+      "identification_prescreening_removed",
+      "screening_title_abstract_counts",
+      "eligibility_fulltext_exclusions_beyond_14"
+    ]
+  },
+  "total_chunks": 25,
+  "total_bytes_utf8": 302061,
+  "total_tables": 24,
+  "chunks": [
+    {
+      "index": 1,
+      "id": "chunk_01",
+      "file": "chunks/chunk_01.html",
+      "sha256": "2063e09abb5d20ca0fbe77cd6c5a1291cfd0792b065b774431b9f9f95e00a205",
+      "bytes_utf8": 11774,
+      "chars": 11762,
+      "sections_covered": [
+        "Title & Front Matter",
+        "Abstract",
+        "1. Introduction",
+        "2. Research Problem"
+      ],
+      "headings": [
+        "Abstract",
+        "1. Introduction",
+        "2. Research Problem"
+      ],
+      "table_numbers": [],
+      "contains_table": true,
+      "insert_image_before_chunk": null,
+      "expected_verification_anchor": "Hajee Mohammad Danesh Science and Technology University (HSTU)"
+    },
+    {
+      "index": 2,
+      "id": "chunk_02",
+      "file": "chunks/chunk_02.html",
+      "sha256": "c58dd0877bbe8fc0ae750c60678ef500bc2765dfb3dda9a8e2804cc0865621c3",
+      "bytes_utf8": 10846,
+      "chars": 10838,
+      "sections_covered": [
+        "3. Research Questions and Hypotheses",
+        "3.1 Research questions",
+        "3.2 Testable hypotheses (Table 1)",
+        "4. Research Objectives",
+        "5. Research Purpose and Significance"
+      ],
+      "headings": [
+        "3. Research Questions and Hypotheses",
+        "3.1 Research questions",
+        "3.2 Testable hypotheses",
+        "4. Research Objectives",
+        "5. Research Purpose and Significance"
+      ],
+      "table_numbers": [
+        1
+      ],
+      "contains_table": true,
+      "insert_image_before_chunk": null,
+      "expected_verification_anchor": "3. Research Questions and Hypotheses"
+    },
+    {
+      "index": 3,
+      "id": "chunk_03",
+      "file": "chunks/chunk_03.html",
+      "sha256": "c1b5a1f90a92ae364bf060868d5623ceba6b5a75825f593a65c1a07466774bb4",
+      "bytes_utf8": 19236,
+      "chars": 19214,
+      "sections_covered": [
+        "6. PRISMA-Framework Systematic Literature Review",
+        "6.1 PRISMA 2020 Protocol, Search Scope, Information Sources, and Eligibility Criteria (Table 2)",
+        "6.2 Study Selection, PRISMA 2020 Flow Reporting, and Corpus Reconciliation (Table 3)"
+      ],
+      "headings": [
+        "6. PRISMA-Framework Systematic Literature Review",
+        "6.1 PRISMA 2020 Protocol, Search Scope, Information Sources, and Eligibility Criteria",
+        "6.2 Study Selection, PRISMA 2020 Flow Reporting, and Corpus Reconciliation"
+      ],
+      "table_numbers": [
+        2,
+        3
+      ],
+      "contains_table": true,
+      "insert_image_before_chunk": null,
+      "expected_verification_anchor": "6. PRISMA-Framework Systematic Literature Review"
+    },
+    {
+      "index": 4,
+      "id": "chunk_04",
+      "file": "chunks/chunk_04.html",
+      "sha256": "950d52c3cb9f5c951eb9f8dac723818f96df3da0faeac11037184d95d8744f49",
+      "bytes_utf8": 12154,
+      "chars": 12104,
+      "sections_covered": [
+        "6.3 Thematic Synthesis Across Clusters A–D",
+        "6.3.1 Cluster A",
+        "6.3.2 Cluster B",
+        "6.3.3 Cluster C",
+        "6.3.4 Cluster D"
+      ],
+      "headings": [
+        "6.3 Thematic Synthesis Across Clusters A–D",
+        "6.3.1 Cluster A: AMR/AGV Intralogistics Planning, Fleet Sizing, and Dynamic Scheduling (n = 4 PDFs + 3 Contextual Works)",
+        "6.3.2 Cluster B: Mixed-Model Assembly Line Part Feeding and Real-Time Mobile Robot Dispatching (n = 3 PDFs + 7 Contextual Works)",
+        "6.3.3 Cluster C: Garment and Textile Manufacturing Automation, Low-Cost IoT, and AI Adoption (n = 2 PDFs + 7 Contextual Works)",
+        "6.3.4 Cluster D: Learning-Based Production Control, Random Forests, Probability Calibration, and Uncertainty (n = 5 PDFs + 1 Contextual Work)"
+      ],
+      "table_numbers": [],
+      "contains_table": false,
+      "insert_image_before_chunk": null,
+      "expected_verification_anchor": "6.3 Thematic Synthesis Across Clusters A–D"
+    },
+    {
+      "index": 5,
+      "id": "chunk_05",
+      "file": "chunks/chunk_05.html",
+      "sha256": "3f172aa68772a42825100d4a767e801643b26b0dd20ae7e394a216b20a359f9b",
+      "bytes_utf8": 17355,
+      "chars": 17344,
+      "sections_covered": [
+        "6.3 Thematic Synthesis Across Clusters A–D (Table 4)",
+        "6.4 Methodological Quality, Risk-of-Bias Appraisal, and Bibliographic Caveats"
+      ],
+      "headings": [
+        "6.4 Methodological Quality, Risk-of-Bias Appraisal, and Bibliographic Caveats"
+      ],
+      "table_numbers": [
+        4
+      ],
+      "contains_table": true,
+      "insert_image_before_chunk": null,
+      "expected_verification_anchor": "6.4 Methodological Quality, Risk-of-Bias Appraisal, and Bibliographic Caveats"
+    },
+    {
+      "index": 6,
+      "id": "chunk_06",
+      "file": "chunks/chunk_06.html",
+      "sha256": "d36879c9503d7cc4f1b9e814841119d8a02dacb3064e1ba016cd27c8b9a63698",
+      "bytes_utf8": 16813,
+      "chars": 16780,
+      "sections_covered": [
+        "6.4 Methodological Quality, Risk-of-Bias Appraisal, and Bibliographic Caveats (Table 5)",
+        "6.5 Cross-Study Synthesis, Methodological Taxonomy, and Research Gap Matrix"
+      ],
+      "headings": [
+        "6.5 Cross-Study Synthesis, Methodological Taxonomy, and Research Gap Matrix"
+      ],
+      "table_numbers": [
+        5
+      ],
+      "contains_table": true,
+      "insert_image_before_chunk": null,
+      "expected_verification_anchor": "6.5 Cross-Study Synthesis, Methodological Taxonomy, and Research Gap Matrix"
+    },
+    {
+      "index": 7,
+      "id": "chunk_07",
+      "file": "chunks/chunk_07.html",
+      "sha256": "2719cf969d65fa5426f0cec659304fc18d1f43b0a424cdfe52330bdcc2bd6b85",
+      "bytes_utf8": 13758,
+      "chars": 13756,
+      "sections_covered": [
+        "6.5 Cross-Study Synthesis, Methodological Taxonomy, and Research Gap Matrix (Table 6, Part 1: Clusters A–B)"
+      ],
+      "headings": [],
+      "table_numbers": [
+        6
+      ],
+      "contains_table": true,
+      "insert_image_before_chunk": null,
+      "expected_verification_anchor": "Table 6. Cross-study methodological taxonomy and RP / RQ / RO / resear"
+    },
+    {
+      "index": 8,
+      "id": "chunk_08",
+      "file": "chunks/chunk_08.html",
+      "sha256": "d20ca0e2afa5784a4f79f975c21a4a4a84af0a6f6a536c55aeb7a1917070d1fe",
+      "bytes_utf8": 16913,
+      "chars": 16910,
+      "sections_covered": [
+        "6.5 Cross-Study Synthesis, Methodological Taxonomy, and Research Gap Matrix (Table 6 continued, Part 2: Clusters C–D, Contextual Works, and Present Study)"
+      ],
+      "headings": [],
+      "table_numbers": [],
+      "contains_table": true,
+      "insert_image_before_chunk": null,
+      "expected_verification_anchor": "Table 6 (continued). Cross-study methodological taxonomy and RP / RQ /",
+      "continues_table": 6
+    },
+    {
+      "index": 9,
+      "id": "chunk_09",
+      "file": "chunks/chunk_09.html",
+      "sha256": "2468b132ca69145dd3273f9a66a638ccc853647288f209262d4bc93817378554",
+      "bytes_utf8": 3595,
+      "chars": 3593,
+      "sections_covered": [
+        "6.5.1 Gap-to-Contribution Summary",
+        "7. Methodology",
+        "7.1 Research design"
+      ],
+      "headings": [
+        "6.5.1 Gap-to-Contribution Summary",
+        "7. Methodology",
+        "7.1 Research design"
+      ],
+      "table_numbers": [],
+      "contains_table": false,
+      "insert_image_before_chunk": null,
+      "expected_verification_anchor": "6.5.1 Gap-to-Contribution Summary"
+    },
+    {
+      "index": 10,
+      "id": "chunk_10",
+      "file": "chunks/chunk_10.html",
+      "sha256": "9ceb6f69aa5e09b878430ab4e4fc50aafbf25f6904145be928900cd0ceb52f1a",
+      "bytes_utf8": 263,
+      "chars": 261,
+      "sections_covered": [
+        "7.1 Research design (Figure 1)"
+      ],
+      "headings": [],
+      "table_numbers": [],
+      "contains_table": false,
+      "insert_image_before_chunk": "figures/fig_01.png",
+      "expected_verification_anchor": "Figure 1. Simulated sewing floor: central store, eight workstations at"
+    },
+    {
+      "index": 11,
+      "id": "chunk_11",
+      "file": "chunks/chunk_11.html",
+      "sha256": "31ab64bf188431e0a2ef0934110208b750f62366b5f603b4b04a09a942db4524",
+      "bytes_utf8": 8534,
+      "chars": 8526,
+      "sections_covered": [
+        "7.2 System description (Figure 2)",
+        "7.3 Garment styles and product-mix variability (Tables 7–8)"
+      ],
+      "headings": [
+        "7.2 System description",
+        "7.3 Garment styles and product-mix variability"
+      ],
+      "table_numbers": [
+        7,
+        8
+      ],
+      "contains_table": true,
+      "insert_image_before_chunk": "figures/fig_02.png",
+      "expected_verification_anchor": "Figure 2. Study pipeline: simulator, state logging, roll-out labelling"
+    },
+    {
+      "index": 12,
+      "id": "chunk_12",
+      "file": "chunks/chunk_12.html",
+      "sha256": "a5ab2cc551aac3eaf4066754b8a31fe35ac156bd2167eb30b540404400234485",
+      "bytes_utf8": 14131,
+      "chars": 14080,
+      "sections_covered": [
+        "7.4 Dispatching policies compared (Table 9)",
+        "7.5 Predictive model (Table 10)"
+      ],
+      "headings": [
+        "7.4 Dispatching policies compared",
+        "7.5 Predictive model"
+      ],
+      "table_numbers": [
+        9,
+        10
+      ],
+      "contains_table": true,
+      "insert_image_before_chunk": null,
+      "expected_verification_anchor": "7.4 Dispatching policies compared"
+    },
+    {
+      "index": 13,
+      "id": "chunk_13",
+      "file": "chunks/chunk_13.html",
+      "sha256": "46e72d97a69dc85430d7c6ca0f395d238b469e864925f2fbb31a81ab002db666",
+      "bytes_utf8": 11682,
+      "chars": 11660,
+      "sections_covered": [
+        "7.6 Experimental design",
+        "7.7 Performance indicators (Table 11)",
+        "7.8 Statistical analysis",
+        "7.9 Verification and validation (Table 12)",
+        "7.10 Software and reproducibility"
+      ],
+      "headings": [
+        "7.6 Experimental design",
+        "7.7 Performance indicators",
+        "7.8 Statistical analysis",
+        "7.9 Verification and validation",
+        "7.10 Software and reproducibility"
+      ],
+      "table_numbers": [
+        11,
+        12
+      ],
+      "contains_table": true,
+      "insert_image_before_chunk": null,
+      "expected_verification_anchor": "7.6 Experimental design"
+    },
+    {
+      "index": 14,
+      "id": "chunk_14",
+      "file": "chunks/chunk_14.html",
+      "sha256": "35003801853639d96b1980f46fd20299a76e90a63407ad5945a6edfb012c9c94",
+      "bytes_utf8": 10410,
+      "chars": 10395,
+      "sections_covered": [
+        "8. Results",
+        "8.1 Simulator verification (Table 13)",
+        "8.2 Predictive model performance (RQ1, H1) (Table 14)"
+      ],
+      "headings": [
+        "8. Results",
+        "8.1 Simulator verification",
+        "8.2 Predictive model performance (RQ1, H1)"
+      ],
+      "table_numbers": [
+        13,
+        14
+      ],
+      "contains_table": true,
+      "insert_image_before_chunk": null,
+      "expected_verification_anchor": "8. Results"
+    },
+    {
+      "index": 15,
+      "id": "chunk_15",
+      "file": "chunks/chunk_15.html",
+      "sha256": "616426e9305b6a8df5d645d4287f031b9814c4ca1a9c4556e0263c9e9f075754",
+      "bytes_utf8": 10556,
+      "chars": 10556,
+      "sections_covered": [
+        "8.2 Predictive model performance (RQ1, H1) (continued: Figure 3, Table 15)"
+      ],
+      "headings": [],
+      "table_numbers": [
+        15
+      ],
+      "contains_table": true,
+      "insert_image_before_chunk": "figures/fig_03.png",
+      "expected_verification_anchor": "Figure 3. Reliability diagrams on held-out seeds: observed stock-out f"
+    },
+    {
+      "index": 16,
+      "id": "chunk_16",
+      "file": "chunks/chunk_16.html",
+      "sha256": "b393b6bd58acf9b6964be605646c235f1122ebba4a6cab2863831f40fbf1f189",
+      "bytes_utf8": 17152,
+      "chars": 17081,
+      "sections_covered": [
+        "8.3 Tuned dispatch parameters (Figure 4, Table 16)",
+        "8.4 Policy comparison in the primary scenario (RQ2) (Table 17)",
+        "8.5 Effects of product-mix variability and delivery delays (RQ1, RQ3)"
+      ],
+      "headings": [
+        "8.3 Tuned dispatch parameters",
+        "8.4 Policy comparison in the primary scenario (RQ2)",
+        "8.5 Effects of product-mix variability and delivery delays (RQ1, RQ3)"
+      ],
+      "table_numbers": [
+        16,
+        17
+      ],
+      "contains_table": true,
+      "insert_image_before_chunk": "figures/fig_04.png",
+      "expected_verification_anchor": "Figure 4. Impurity-based feature importance of the random forest."
+    },
+    {
+      "index": 17,
+      "id": "chunk_17",
+      "file": "chunks/chunk_17.html",
+      "sha256": "b3e49073ffa63a9bb2f243c910ece82578491c6ef8f5e2035350f52e4b0c5a8b",
+      "bytes_utf8": 14963,
+      "chars": 14961,
+      "sections_covered": [
+        "8.5 Effects of product-mix variability and delivery delays (RQ1, RQ3) (continued: Figure 5, Table 18)"
+      ],
+      "headings": [],
+      "table_numbers": [
+        18
+      ],
+      "contains_table": true,
+      "insert_image_before_chunk": "figures/fig_05.png",
+      "expected_verification_anchor": "Figure 5. Starvation by product-mix level and delay probability (2 AMR"
+    },
+    {
+      "index": 18,
+      "id": "chunk_18",
+      "file": "chunks/chunk_18.html",
+      "sha256": "bba3b906e7725bd84e5d292db5c82b10d26a7b0f4e10b15944d530fd88bf5dfc",
+      "bytes_utf8": 16134,
+      "chars": 16113,
+      "sections_covered": [
+        "8.6 Paired comparisons with the conventional policies (H2, H4) (Table 19)",
+        "8.7 Starvation–inventory trade-off"
+      ],
+      "headings": [
+        "8.6 Paired comparisons with the conventional policies (H2, H4)",
+        "8.7 Starvation–inventory trade-off"
+      ],
+      "table_numbers": [
+        19
+      ],
+      "contains_table": true,
+      "insert_image_before_chunk": null,
+      "expected_verification_anchor": "8.6 Paired comparisons with the conventional policies (H2, H4)"
+    },
+    {
+      "index": 19,
+      "id": "chunk_19",
+      "file": "chunks/chunk_19.html",
+      "sha256": "da40de4aa466c23091111812b3723265f662b4ce89cd7d771218f3c6922371e8",
+      "bytes_utf8": 463,
+      "chars": 461,
+      "sections_covered": [
+        "8.7 Starvation–inventory trade-off (Figure 6)",
+        "8.8 Effect of robot fleet size (RQ2, RQ3, H4)"
+      ],
+      "headings": [
+        "8.8 Effect of robot fleet size (RQ2, RQ3, H4)"
+      ],
+      "table_numbers": [],
+      "contains_table": false,
+      "insert_image_before_chunk": "figures/fig_06.png",
+      "expected_verification_anchor": "Figure 6. Starvation–inventory trade-off in the primary scenario; each"
+    },
+    {
+      "index": 20,
+      "id": "chunk_20",
+      "file": "chunks/chunk_20.html",
+      "sha256": "3005e4296aa819bdec8bdcbdfd943183f41b74e41254431461e3783ce44738b9",
+      "bytes_utf8": 16565,
+      "chars": 16531,
+      "sections_covered": [
+        "8.8 Effect of robot fleet size (RQ2, RQ3, H4) (continued: Figure 7, Table 20)",
+        "8.9 Ablation: calibration and uncertainty (H3) (Table 21)",
+        "8.10 Summary of hypothesis tests"
+      ],
+      "headings": [
+        "8.9 Ablation: calibration and uncertainty (H3)",
+        "8.10 Summary of hypothesis tests"
+      ],
+      "table_numbers": [
+        20,
+        21
+      ],
+      "contains_table": true,
+      "insert_image_before_chunk": "figures/fig_07.png",
+      "expected_verification_anchor": "Figure 7. Starvation by fleet size in the high-mix, pd = 0.10 scenario"
+    },
+    {
+      "index": 21,
+      "id": "chunk_21",
+      "file": "chunks/chunk_21.html",
+      "sha256": "dadaa7ce45e301b115b8213300665ed70e691d8fb02a08b02aff56caf0cf37e7",
+      "bytes_utf8": 11374,
+      "chars": 11352,
+      "sections_covered": [
+        "9. Discussion",
+        "9.1 Answers to the research questions",
+        "9.2 Interpretation and relation to the literature",
+        "9.3 Practical implications for garment manufacturers",
+        "10. Limitations and Threats to Validity"
+      ],
+      "headings": [
+        "9. Discussion",
+        "9.1 Answers to the research questions",
+        "9.2 Interpretation and relation to the literature",
+        "9.3 Practical implications for garment manufacturers",
+        "10. Limitations and Threats to Validity"
+      ],
+      "table_numbers": [],
+      "contains_table": true,
+      "insert_image_before_chunk": null,
+      "expected_verification_anchor": "9. Discussion"
+    },
+    {
+      "index": 22,
+      "id": "chunk_22",
+      "file": "chunks/chunk_22.html",
+      "sha256": "c58fe0d765a3546782f46222a42709077a252fbf99898bf53146ffc3257a8b7c",
+      "bytes_utf8": 16911,
+      "chars": 16721,
+      "sections_covered": [
+        "11. Conclusion and Future Work",
+        "Declarations",
+        "References"
+      ],
+      "headings": [
+        "11. Conclusion and Future Work",
+        "Declarations",
+        "References"
+      ],
+      "table_numbers": [],
+      "contains_table": false,
+      "insert_image_before_chunk": null,
+      "expected_verification_anchor": "11. Conclusion and Future Work"
+    },
+    {
+      "index": 23,
+      "id": "chunk_23",
+      "file": "chunks/chunk_23.html",
+      "sha256": "08b347d5cdabd43d883cb025f78758e76a09374540efcf7d864a02f8b357c34b",
+      "bytes_utf8": 11345,
+      "chars": 11332,
+      "sections_covered": [
+        "Appendix A. Simulation parameters (Table 22)",
+        "Appendix B. Algorithms"
+      ],
+      "headings": [
+        "Appendix A. Simulation parameters",
+        "Appendix B. Algorithms"
+      ],
+      "table_numbers": [
+        22
+      ],
+      "contains_table": true,
+      "insert_image_before_chunk": null,
+      "expected_verification_anchor": "Appendix A. Simulation parameters"
+    },
+    {
+      "index": 24,
+      "id": "chunk_24",
+      "file": "chunks/chunk_24.html",
+      "sha256": "f9ada69cc8b8cdb3d0794a4a2a11ecb2cc3d4c45c6de7ee288d0b13697082915",
+      "bytes_utf8": 15738,
+      "chars": 15726,
+      "sections_covered": [
+        "Appendix C. Tuning results (Tables 23–24)"
+      ],
+      "headings": [
+        "Appendix C. Tuning results"
+      ],
+      "table_numbers": [
+        23,
+        24
+      ],
+      "contains_table": true,
+      "insert_image_before_chunk": null,
+      "expected_verification_anchor": "Appendix C. Tuning results"
+    },
+    {
+      "index": 25,
+      "id": "chunk_25",
+      "file": "chunks/chunk_25.html",
+      "sha256": "ea06d5d94579d87819a2b0bc195e912b176d8e6cd29e44e6106a4b13ab1fd72c",
+      "bytes_utf8": 3396,
+      "chars": 3396,
+      "sections_covered": [
+        "Appendix D. Supplementary files"
+      ],
+      "headings": [
+        "Appendix D. Supplementary files"
+      ],
+      "table_numbers": [],
+      "contains_table": true,
+      "insert_image_before_chunk": null,
+      "expected_verification_anchor": "Appendix D. Supplementary files"
+    }
+  ]
+}
